@@ -1,0 +1,15 @@
+{
+  "name": "@ripr/extension",
+  "version": "0.1.0",
+  "description": "Browser extension for ripr downloader",
+  "scripts": {
+    "build": "tsc && npm run copy",
+    "dev": "tsc --watch",
+    "copy": "cp manifest.json dist/ && cp -r src/popup/popup.html dist/popup/",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.258",
+    "typescript": "^5.3.3"
+  }
+}

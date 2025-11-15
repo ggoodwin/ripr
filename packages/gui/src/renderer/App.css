@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.app-header {
+  background-color: #252526;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  color: #58a6ff;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  color: #8b949e;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tabs button {
+  padding: 12px 24px;
+  background-color: #2d2d30;
+  color: #d4d4d4;
+  border: 1px solid #3e3e42;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.tabs button:hover {
+  background-color: #3e3e42;
+}
+
+.tabs button.active {
+  background-color: #58a6ff;
+  color: #ffffff;
+  border-color: #58a6ff;
+}
+
+.download-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.url-input,
+.destination-input {
+  flex: 1;
+  padding: 12px;
+  background-color: #2d2d30;
+  color: #d4d4d4;
+  border: 1px solid #3e3e42;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.url-input:focus,
+.destination-input:focus {
+  outline: none;
+  border-color: #58a6ff;
+}
+
+.download-button {
+  padding: 12px 32px;
+  background-color: #58a6ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.download-button:hover {
+  background-color: #3a8edb;
+}
+
+.downloads-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.downloads-header h2 {
+  font-size: 1.5rem;
+  color: #d4d4d4;
+}
+
+.clear-button {
+  padding: 8px 16px;
+  background-color: #2d2d30;
+  color: #d4d4d4;
+  border: 1px solid #3e3e42;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.clear-button:hover {
+  background-color: #3e3e42;
+}
+
+.downloads-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  color: #8b949e;
+  font-size: 16px;
+}
+
+.download-item {
+  background-color: #2d2d30;
+  border: 1px solid #3e3e42;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.download-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.download-filename {
+  font-weight: 600;
+  color: #d4d4d4;
+  font-size: 15px;
+}
+
+.download-url {
+  font-size: 13px;
+  color: #8b949e;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #3e3e42;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #58a6ff;
+  transition: width 0.3s;
+  border-radius: 4px;
+}
+
+.progress-text {
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.download-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #8b949e33;
+  color: #8b949e;
+}
+
+.status-downloading {
+  background-color: #58a6ff33;
+  color: #58a6ff;
+}
+
+.status-completed {
+  background-color: #3fb95033;
+  color: #3fb950;
+}
+
+.status-failed {
+  background-color: #f8514933;
+  color: #f85149;
+}
+
+.status-cancelled {
+  background-color: #8b949e33;
+  color: #8b949e;
+}
+
+.cancel-button {
+  padding: 6px 16px;
+  background-color: #f85149;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.cancel-button:hover {
+  background-color: #d73a49;
+}
